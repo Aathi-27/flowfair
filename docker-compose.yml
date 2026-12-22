@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:///./data/flowfair.db
+      JWT_SECRET: local-dev-secret
+      SEED_ON_START: "1"
+      TICK_SECONDS: "1"
+    volumes:
+      - ./data:/app/data
