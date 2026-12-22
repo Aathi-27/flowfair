@@ -7,7 +7,8 @@ A shared irrigation pump is billed by the owner's clock, never by the litre: a w
 costs the same as a full flow. FlowFair retrofits the pump with a litre meter and a one-time pump token,
 then settles the bill on the litres the meter actually counted.
 
-Live demo: _link added after deploy_
+Live demo: **https://flowfair.onrender.com**  
+Demo video (37 s, silent, recorded on the hosted build): **[flowfair-demo.mp4](https://github.com/Aathi-27/flowfair/releases/download/v0.2-round2-demo/flowfair-demo.mp4)**
 
 ## What is simulated, and what is real
 
