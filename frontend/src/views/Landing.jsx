@@ -13,7 +13,7 @@ export default function Landing({ users, onStartFarmer, onStartOwner }) {
           </p>
           <div className="hero-actions">
             <button className="primary" onClick={onStartFarmer} disabled={!farmers}>
-              Open the farmer app
+              {farmers ? 'Open the farmer app' : 'Loading demo accounts...'}
             </button>
             <button className="secondary" onClick={onStartOwner}>
               Owner dashboard

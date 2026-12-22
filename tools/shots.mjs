@@ -7,7 +7,16 @@ fs.mkdirSync(OUT, { recursive: true })
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
-async function clickText(page, text, { tag = 'button' } = {}) {
+async function clickText(page, text, { tag = 'button', wait = 45000 } = {}) {
+  await page.waitForFunction(
+    (text, tag) =>
+      [...document.querySelectorAll(tag)].some(
+        (n) => (n.innerText || '').toLowerCase().includes(text.toLowerCase()) && !n.disabled,
+      ),
+    { timeout: wait, polling: 250 },
+    text,
+    tag,
+  )
   const found = await page.evaluate(
     (text, tag) => {
       const nodes = [...document.querySelectorAll(tag)]
@@ -37,6 +46,7 @@ const browser = await puppeteer.launch({
   defaultViewport: { width: 1360, height: 900 },
 })
 const page = await browser.newPage()
+page.setDefaultNavigationTimeout(90000); page.setDefaultTimeout(90000);
 page.on('console', (m) => {
   if (m.type() === 'error') console.log('page error:', m.text())
 })
