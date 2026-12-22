@@ -60,6 +60,10 @@ def api_root():
     return {"app": "FlowFair", "version": settings.version, "docs": "/docs"}
 
 
+MEDIA_DIR = Path(__file__).parent / "media"
+if MEDIA_DIR.exists():
+    app.mount("/media", StaticFiles(directory=MEDIA_DIR), name="media")
+
 if STATIC_DIR.exists():
     app.mount("/assets", StaticFiles(directory=STATIC_DIR / "assets"), name="assets")
 

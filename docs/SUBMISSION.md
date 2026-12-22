@@ -13,7 +13,7 @@ Round 2 window: 22 Dec 00:00 IST to 24 Dec 00:00 IST. Round 3: 25-28 Dec.
 | Team / entrant | aathithyaarasus (solo) |
 | GitHub repository | https://github.com/Aathi-27/flowfair |
 | Hosted prototype | https://flowfair.onrender.com |
-| Demo video | https://github.com/Aathi-27/flowfair/releases/download/v0.2-round2-demo/flowfair-demo.mp4 (37 s, silent, recorded on the hosted build) |
+| Demo video | https://flowfair.onrender.com/media/flowfair-demo.mp4 (plays in the browser, 37 s, silent) |
 | Documentation | In the repo: `README.md`, `docs/ARCHITECTURE.md`, `docs/API.md`, `docs/DISCLOSURE.md`, `docs/DEMO.md` |
 | Setup instructions | `README.md` section "Run it locally" (uvicorn or docker compose) |
 
